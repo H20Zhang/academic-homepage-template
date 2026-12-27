@@ -38,4 +38,4 @@ Open `http://localhost:4000`. To verify the production build, run `bundle exec r
 
 ## License
 
-MIT. See [LICENSE](LICENSE), [third-party notices](THIRD_PARTY_NOTICES.md), and [contribution instructions](CONTRIBUTING.md). Your own site content and assets remain subject to their respective rights.
+MITNC-1.0 for original material. Upstream theme code retains its MIT license. See [LICENSE](LICENSE), [third-party notices](THIRD_PARTY_NOTICES.md), and [contribution instructions](CONTRIBUTING.md). Your own site content and assets remain subject to their respective rights.
